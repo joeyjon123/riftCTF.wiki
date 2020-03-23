@@ -12,4 +12,4 @@ Flag: riftCTF{W3lc0me_t0_c1ph3rcell}
 
 
 
-Note: Post has been removed after the challenge and the flag is unavailable now.
+Note: Post has been edited after the challenge and the flag is unavailable now.
