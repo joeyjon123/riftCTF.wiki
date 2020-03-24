@@ -10,4 +10,6 @@ Doing some research, we discover that the cipher is using the Hylian Alphabet fr
 
 ![](https://github.com/joeyjon123/riftCTF/blob/master/hylian%20alphabet.png)
 
-Translating from the Hylian Alphabet to English, we get 
+Translating from the Hylian Alphabet to English, we get riftctfsurvivalofthefittest.
+
+Flag: riftCTF{survival_of_the_fittest}
