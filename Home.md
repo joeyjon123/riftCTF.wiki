@@ -10,6 +10,8 @@ Here is our category breakdown.
 
 Our worst categories were Reversing and Forensics where we got 2/5 solves and 2/4 solves respectively. We maxed out on all of the other categories, solving all 3 Steganography challenges, all 6 Miscellaneous challenges, all 6 Cryptography Challenges, and all 7 Osint Challenges.
 
+# Writeups
+
 ## Osint 7/7 1700 points
 [Osint 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Osint-0x001)
 
