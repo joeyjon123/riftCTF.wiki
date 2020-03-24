@@ -11,7 +11,7 @@ From our biology lessons, we recognize that this is a string of DNA Codons. The 
 
 Looking up DNA encryption/decryption techniques, we find that A, C, G, and T are all mapped to binary values. When combined, they form a binary string which should decode to the flag. 
 
-We first tried using these mappings:
+We first tried using the standard mappings:
 A(0) – 00
 T(1) – 01
 C(2) – 10
