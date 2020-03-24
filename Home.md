@@ -6,7 +6,7 @@ We were 16th place with 4200 points.
 Here is our category breakdown.
 ![](https://github.com/joeyjon123/riftCTF/blob/master/Category%20Breakdown.png)
 
-Our worst categories were Reversing and Forensics with 2 solves each. We maxed out on all of the other categories, solving all 3 Steganography challenges, all 6 Miscellaneous challenges, all 6 Cryptography Challenges, and all 7 Osint Challenges.
+Our worst categories were Reversing and Forensics where we got 2/5 solves and 2/4 solves respectively. We maxed out on all of the other categories, solving all 3 Steganography challenges, all 6 Miscellaneous challenges, all 6 Cryptography Challenges, and all 7 Osint Challenges.
 
 ## Crypto
 [Crypto 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x001)
