@@ -8,20 +8,7 @@ Here is our category breakdown.
 
 Our worst categories were Reversing and Forensics where we got 2/5 solves and 2/4 solves respectively. We maxed out on all of the other categories, solving all 3 Steganography challenges, all 6 Miscellaneous challenges, all 6 Cryptography Challenges, and all 7 Osint Challenges.
 
-## Crypto
-[Crypto 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x001)
-
-[Crypto 0x0002](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x002)
-
-[Crypto 0x0003](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x003)
-
-[Crypto 0x0004](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x004)
-
-[Crypto 0x0005](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x005)
-
-[Crypto 0x0007](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x007)
-
-## Osint
+## Osint 7/7 1700 points
 [Osint 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Osint-0x001)
 
 [Osint 0x0003](https://github.com/joeyjon123/riftCTF/wiki/Osint-0x003)
@@ -36,7 +23,20 @@ Our worst categories were Reversing and Forensics where we got 2/5 solves and 2/
 
 [Osint 0x0008](https://github.com/joeyjon123/riftCTF/wiki/Osint-0x008)
 
-## Stego
+## Crypto 6/6 850 points
+[Crypto 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x001)
+
+[Crypto 0x0002](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x002)
+
+[Crypto 0x0003](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x003)
+
+[Crypto 0x0004](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x004)
+
+[Crypto 0x0005](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x005)
+
+[Crypto 0x0007](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x007)
+
+## Stego 3/3 500 points
 [Stego 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Stego-0x001)
 
 [Stego 0x0003](https://github.com/joeyjon123/riftCTF/wiki/Stego-0x003)
