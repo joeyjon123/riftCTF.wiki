@@ -1,5 +1,7 @@
 # **Welcome to the riftCTF wiki from the CTF Detectives Team!**
 
+[Our CTFTime Team](https://ctftime.org/team/112636)
+
 We were 16th place with 4200 points.
 ![](https://github.com/joeyjon123/riftCTF/blob/master/Placement%20and%20Score.png)
 
