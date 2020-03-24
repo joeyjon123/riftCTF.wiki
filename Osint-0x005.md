@@ -10,4 +10,10 @@ The live view gives us access to move the camera. Originally, when we viewed the
 
 To our right, we have a park/forest and to our left, we have a lot of residential areas. The camera is on the roof/wall of a large building overlooking the area. Looking around, we find that we are on the roof of a church. In the center, one of the most distinct features we see is something that resembles a tower in front of a large building with corner turrets. We know that it is a fountain because there is a basin underneath. Across from us, we see many people driving and walking around and see many people going into the shops.
 
-We go through the list of fountains in Belgium, on https://commons.wikimedia.org/wiki/Category:Fountains_in_Belgium, and find that there is a match.
+We go through the list of fountains in Belgium, on https://commons.wikimedia.org/wiki/Category:Fountains_in_Belgium, and find that there is a match called The Marbol Fountain.
+
+![](https://github.com/joeyjon123/riftCTF/blob/master/marbol%20fountain.jpeg)
+
+Doing more research on the fountain, we find that it is located in the Grote Markt in Geraardsbergen. Going there on Google Maps confirms that we have correctly located the camera.
+
+Flag: riftCTF{Belgium}
