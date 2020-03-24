@@ -1,5 +1,13 @@
 # **Welcome to the riftCTF wiki from the CTF Detectives Team!**
 
+We were 16th place with 4200 points.
+![](https://github.com/joeyjon123/riftCTF/blob/master/Placement%20and%20Score.png)
+
+Here is our category breakdown.
+![](https://github.com/joeyjon123/riftCTF/blob/master/Category%20Breakdown.png)
+
+Our worst categories were Reversing and Forensics with 2 solves each. We maxed out on all of the other categories, solving all 3 Steganography challenges, all 6 Miscellaneous challenges, all 6 Cryptography Challenges, and all 7 Osint Challenges.
+
 ## Crypto
 [Crypto 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Crypto-0x001)
 
@@ -25,6 +33,8 @@
 [Osint 0x0006](https://github.com/joeyjon123/riftCTF/wiki/Osint-0x006)
 
 [Osint 0x0007](https://github.com/joeyjon123/riftCTF/wiki/Osint-0x007)
+
+[Osint 0x0008](https://github.com/joeyjon123/riftCTF/wiki/Osint-0x008)
 
 ## Stego
 [Stego 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Stego-0x001)
