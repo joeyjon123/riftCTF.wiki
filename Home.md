@@ -46,3 +46,16 @@ Our worst categories were Reversing and Forensics where we got 2/5 solves and 2/
 [Stego 0x0003](https://github.com/joeyjon123/riftCTF/wiki/Stego-0x003)
 
 [Stego 0x0004](https://github.com/joeyjon123/riftCTF/wiki/Stego-0x004)
+
+## Misc 6/6 400 points
+[Misc 0x0001](https://github.com/joeyjon123/riftCTF/wiki/Misc-0x001)
+
+[Misc 0x0002](https://github.com/joeyjon123/riftCTF/wiki/Misc-0x002)
+
+[Misc 0x0003](https://github.com/joeyjon123/riftCTF/wiki/Misc-0x003)
+
+[Misc 0x0004](https://github.com/joeyjon123/riftCTF/wiki/Misc-0x004)
+
+[Misc 0x0005](https://github.com/joeyjon123/riftCTF/wiki/Misc-0x005)
+
+[Misc 0x0006](https://github.com/joeyjon123/riftCTF/wiki/Misc-0x006)
