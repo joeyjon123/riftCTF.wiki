@@ -12,6 +12,6 @@ Oof, we got rickrolled. riftCTF{rick roll'd} is just a bait and isn't the correc
 
 Looking at the hint, we see that the correct flag is in plain sight and that the flag format is riftCTFflaghere. So, we backtrack and go back to the video description and look closer.
 
-Result: We look more closely at the fake, rickroll link, http://bit.ly/riftCTFnow_you_see_me, and see that the flag is actually right in front of us, in the link.
+Result: We look more closely at the fake, rickroll link, http://bit.ly/riftCTFnow_you_see_me, and see that the flag is actually right in front of us in the link.
 
 Flag: riftCTFnow_you_see_me
