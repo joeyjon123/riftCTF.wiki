@@ -10,6 +10,6 @@ Link: https://siliconangle.com/2019/10/23/google-reaches-quantum-supremacy-miles
 
 ![](https://github.com/joeyjon123/riftCTF/blob/master/google%20sycamore%20chip.png)
 
-Result: Going through the page, we learn that at one of Google's research labs, they developed a 53-qubit, superconducting chip called Sycamore. Google claimed that they achieved quantum supremacy, "the ability to perform complex calculations too difficult for even the most sophisticated classical machines."
+Result: Going through the page, we learn that at one of Google's research labs, they developed a 53-qubit, superconducting chip called Sycamore. Google claimed that Sycamore achieved quantum supremacy, "the ability to perform complex calculations too difficult for even the most sophisticated classical machines", by successfully completing complex calculations.
 
 Flag: riftCTF{Sycamore} 
