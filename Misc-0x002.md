@@ -10,7 +10,7 @@ When we play the Youtube video and have Shazam listening to the audio, we get a 
 
 ![](https://github.com/joeyjon123/riftCTF/blob/master/shazam%20no%20result.jpg)
 
-Listening to the audio, we realized that the song was reversed, so we found Kapwing, a tool to reverse the audio of a Youtube video.
+Listening to the audio, we realized that the song was reversed, so we looked for tools to reverse the audio of a Youtube video and found Kapwing.
 
 Link to the reversed audio: https://www.kapwing.com/videos/5e7ed97745d0350015dba5e1.
 
