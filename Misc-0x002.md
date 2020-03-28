@@ -1,0 +1,21 @@
+![](https://github.com/joeyjon123/riftCTF/blob/master/Misc%202%20Challenge.png)
+
+For this challenge, we are given a Youtube link, https://youtu.be/erECF4vlKQ8. Opening the video reveals some audio and we are asked to find the song name.
+
+A good tool for challenges like these is the mobile app, Shazam. Pressing the Shazam button brings you to a screen like this, meaning that the app is listening and will find the song and its details.
+
+![](https://github.com/joeyjon123/riftCTF/blob/master/shazam.PNG)
+
+When we play the Youtube video and have Shazam listening to the audio, we get a screen saying that Shazam can not find a song matching the audio.
+
+![](https://github.com/joeyjon123/riftCTF/blob/master/shazam%20no%20result.jpg)
+
+Listening to the audio, we realized that the song was reversed, so we found Kapwing, a tool to reverse the audio of a Youtube video.
+
+Link to the reversed audio: https://www.kapwing.com/videos/5e7ed97745d0350015dba5e1.
+
+Result: When we play the new, reversed audio and have Shazam listening to the audio, we find out that we are listening to The Hills by The Weeknd.
+
+![](https://github.com/joeyjon123/riftCTF/blob/master/shazam%20result.jpg)
+
+Flag: riftCTF{The_Hills}
