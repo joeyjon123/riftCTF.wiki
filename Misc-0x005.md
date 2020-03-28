@@ -8,6 +8,6 @@ Link: https://www.cloudflare.com/learning/ddos/ddos-attack-tools/slowloris/
 
 ![](https://github.com/joeyjon123/riftCTF/blob/master/slowloris%20ddos%20attack.png)
 
-Result: Going through the page, we find that Slowloris is an application layer attack.
+Result: Going through the page, we learn that Slowloris is an application layer attack.
 
 Flag: riftCTF{Application}
