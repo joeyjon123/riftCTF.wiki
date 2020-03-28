@@ -1,6 +1,6 @@
 ![](https://github.com/joeyjon123/riftCTF/blob/master/Misc%205%20Challenge.png)
 
-For this challenge, we're asked a simple question: "Slowloris DDoS targets which layer?"
+For this challenge, we are asked a simple question: "Slowloris DDoS targets which layer?"
 
 Doing a quick google search on Slowloris DDos, we find that Cloudflare has a page on the topic.
 
