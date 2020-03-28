@@ -6,6 +6,6 @@ Result: Going into the channel, we find a post by the admin containing the flag 
 
 Flag: riftCTF{sanity_check}
 
-![](https://github.com/joeyjon123/riftCTF/blob/master/discord.png)
+Note: This is the channel that the flag used to be on. The permissions to the channel have been changed after the challenge and the flag is unavailable now.
 
-Note: The permissions to the channel have been changed after the challenge and the flag is unavailable now. 
+![](https://github.com/joeyjon123/riftCTF/blob/master/discord.png)
